@@ -39,3 +39,6 @@ date,market,ticker,name,from,to,kind,flags
 2026-11-30,US,SHOP,Shopify Inc.,4,2,up,
 2026-11-30,US,RTX,RTX Corporation,4,3,up,
 2026-11-30,US,WMT,Walmart Inc.,3,4,down,
+2026-12-01,KR,042700.KS,한미반도체,2,1,enter_t1,
+2026-12-01,KR,003670.KS,포스코퓨처엠,4,3,up,
+2026-12-01,KR,003670.KS,포스코퓨처엠,4,3,flag,momentum_crash
