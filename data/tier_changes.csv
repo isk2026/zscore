@@ -43,3 +43,5 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-01,KR,003670.KS,포스코퓨처엠,4,3,up,
 2026-12-01,KR,003670.KS,포스코퓨처엠,4,3,flag,momentum_crash
 2026-12-02,US,MRVL,"Marvell Technology, Inc.",1,1,flag,momentum_crash
+2026-12-03,KR,010120.KS,LS ELECTRIC,4,3,up,
+2026-12-03,KR,010120.KS,LS ELECTRIC,4,3,flag,momentum_crash
