@@ -45,3 +45,6 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-02,US,MRVL,"Marvell Technology, Inc.",1,1,flag,momentum_crash
 2026-12-03,KR,010120.KS,LS ELECTRIC,4,3,up,
 2026-12-03,KR,010120.KS,LS ELECTRIC,4,3,flag,momentum_crash
+2026-12-04,KR,010120.KS,LS ELECTRIC,3,4,down,
+2026-12-04,KR,030200.KS,KT,1,1,flag,theme_hype
+2026-12-04,KR,006400.KS,삼성SDI,3,3,flag,bankruptcy
