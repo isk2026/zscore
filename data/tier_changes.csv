@@ -50,3 +50,4 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-04,KR,006400.KS,삼성SDI,3,3,flag,bankruptcy
 2026-12-04,KR,010120.KS,LS ELECTRIC,3,4,down,
 2026-12-04,KR,030200.KS,KT,1,1,flag,theme_hype
+2026-12-07,US,SHOP,Shopify Inc.,2,4,down,
