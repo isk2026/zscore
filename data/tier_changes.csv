@@ -57,3 +57,5 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-08,US,SNOW,Snowflake Inc.,1,1,flag,momentum_crash
 2026-12-09,KR,003670.KS,포스코퓨처엠,3,4,down,
 2026-12-09,KR,096770.KS,SK이노베이션,3,4,down,
+2026-12-10,US,AMAT,"Applied Materials, Inc.",2,1,enter_t1,
+2026-12-10,US,RTX,RTX Corporation,4,3,up,
