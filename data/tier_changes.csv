@@ -61,3 +61,7 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-10,US,RTX,RTX Corporation,4,3,up,
 2026-12-11,US,SNOW,Snowflake Inc.,1,3,exit_t1,
 2026-12-11,US,XOM,ExxonMobil Holdings Corporation,3,4,down,
+2026-12-14,US,SNOW,Snowflake Inc.,3,1,enter_t1,
+2026-12-14,US,AMAT,"Applied Materials, Inc.",1,2,exit_t1,
+2026-12-15,KR,055550.KS,신한지주,1,1,flag,momentum_crash
+2026-12-15,KR,030200.KS,KT,1,1,flag,theme_hype
