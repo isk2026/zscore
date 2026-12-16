@@ -67,3 +67,10 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-15,KR,030200.KS,KT,1,1,flag,theme_hype
 2026-12-15,US,PFE,"Pfizer, Inc.",3,4,down,
 2026-12-15,US,RTX,RTX Corporation,3,4,down,
+2026-12-16,US,META,META,2,1,enter_t1,
+2026-12-16,US,SNOW,SNOW,1,3,exit_t1,
+2026-12-16,US,AMZN,AMZN,4,3,up,
+2026-12-16,US,JNJ,JNJ,4,3,up,
+2026-12-16,US,XOM,XOM,4,3,up,
+2026-12-16,US,MU,MU,1,1,flag,momentum_crash
+2026-12-16,US,SHOP,SHOP,1,1,flag,momentum_crash
