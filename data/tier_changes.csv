@@ -74,3 +74,4 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-16,US,XOM,XOM,4,3,up,
 2026-12-16,US,MU,MU,1,1,flag,momentum_crash
 2026-12-16,US,SHOP,SHOP,1,1,flag,momentum_crash
+2026-12-17,US,MU,"Micron Technology, Inc.",1,1,flag,momentum_crash
