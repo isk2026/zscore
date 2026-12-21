@@ -75,3 +75,10 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-16,US,MU,MU,1,1,flag,momentum_crash
 2026-12-16,US,SHOP,SHOP,1,1,flag,momentum_crash
 2026-12-17,US,MU,"Micron Technology, Inc.",1,1,flag,momentum_crash
+2026-12-21,US,AMZN,"Amazon.com, Inc.",4,3,up,
+2026-12-21,US,GM,General Motors Company,4,3,up,
+2026-12-21,US,SBUX,Starbucks Corporation,3,4,down,
+2026-12-21,US,MRK,"Merck & Company, Inc.",3,4,down,
+2026-12-21,US,CVX,Chevron Corporation,3,4,down,
+2026-12-21,US,PLTR,Palantir Technologies Inc.,1,1,flag,momentum_crash
+2026-12-21,US,GM,General Motors Company,4,3,flag,theme_hype
