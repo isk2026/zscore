@@ -90,3 +90,5 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-24,US,SHOP,Shopify Inc.,1,4,exit_t1,
 2026-12-24,US,WMT,Walmart Inc.,4,3,up,
 2026-12-24,US,MRK,"Merck & Company, Inc.",4,3,up,
+2026-12-24,KR,042700.KS,한미반도체,1,2,exit_t1,
+2026-12-24,KR,009150.KS,삼성전기,3,4,down,
