@@ -94,3 +94,6 @@ date,market,ticker,name,from,to,kind,flags
 2026-12-24,KR,009150.KS,삼성전기,3,4,down,
 2026-12-28,US,SHOP,Shopify Inc.,4,1,enter_t1,
 2026-12-28,US,AMZN,"Amazon.com, Inc.",3,4,down,
+2026-12-29,KR,042700.KS,한미반도체,2,1,enter_t1,
+2026-12-29,KR,009150.KS,삼성전기,4,3,up,
+2026-12-29,KR,009150.KS,삼성전기,4,3,flag,momentum_crash
